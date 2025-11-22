@@ -29,27 +29,22 @@ int main() {
         std::cout << "" << "\n";
 
         choix = recuperer();
-
+        if (choix==-1) break;
+        x = recuperer();
+        y = recuperer();
+        
         switch ((int) choix)
         {
         case 1:
-            x = recuperer();
-            y = recuperer();
             afficher(addition(x, y));
             break;
         case 2:
-            x = recuperer();
-            y = recuperer();
             afficher(soustraction(x, y));
             break;
         case 3:
-            x = recuperer();
-            y = recuperer();
             afficher(multiplication(x, y));
             break;
         case 4:
-            x = recuperer();
-            y = recuperer();
             afficher(division(x, y));
             break;
         default:
